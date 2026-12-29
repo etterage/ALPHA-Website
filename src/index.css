@@ -1,0 +1,27 @@
+@import "tailwindcss";
+
+@import url('https://fonts.googleapis.com/css2?family=Arvo:wght@400;700&display=swap');
+
+html {
+    font-family: "Poppins", sans-serif;
+}
+
+/* Our Client slideshow */
+@keyframes client-scroll {
+    from {
+        transform: translateX(0);
+    }
+    to {
+        transform: translateX(-50%);
+    }
+}
+
+@theme {
+    --animate-client-scroll: client-scroll 30s linear infinite;
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .animate-client-scroll {
+        animation: none;
+    }
+}
